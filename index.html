@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Re:48 - 若返り禁煙スコア</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="score-hero" aria-labelledby="app-title">
+        <div class="topbar">
+          <div>
+            <p class="eyebrow">Anti-aging quit tracker</p>
+            <h1 id="app-title">Re:48</h1>
+          </div>
+          <button class="icon-button" id="settingsToggle" type="button" aria-label="設定を開く" title="設定">⚙</button>
+        </div>
+
+        <div class="score-ring" aria-live="polite">
+          <svg viewBox="0 0 220 220" role="img" aria-label="若返りスコア">
+            <circle class="ring-bg" cx="110" cy="110" r="96"></circle>
+            <circle class="ring-progress" id="scoreRing" cx="110" cy="110" r="96"></circle>
+          </svg>
+          <div class="score-copy">
+            <span class="score-label">若返りスコア</span>
+            <strong id="scoreValue">--.-</strong>
+            <span id="scoreStage">計算中</span>
+          </div>
+        </div>
+
+        <div class="live-row">
+          <div>
+            <span>次の +0.1</span>
+            <strong id="nextGain">--分</strong>
+          </div>
+          <div>
+            <span>上昇ペース</span>
+            <strong id="hourlyGain">+-- / 時間</strong>
+          </div>
+          <div>
+            <span>禁煙時間</span>
+            <strong id="quitTime">--</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="message-panel">
+        <p id="mainMessage">吸わない時間が、肌・血流・声を回復側に戻しています。</p>
+      </section>
+
+      <section class="action-grid" aria-label="今日の操作">
+        <button class="primary-action" id="cravingButton" type="button">
+          <span>吸いたい</span>
+          <strong>3分レスキュー</strong>
+        </button>
+        <button class="secondary-action" id="smokedButton" type="button">
+          <span>吸ってしまった</span>
+          <strong>記録する</strong>
+        </button>
+      </section>
+
+      <section class="rescue-panel hidden" id="rescuePanel" aria-live="polite">
+        <div class="rescue-head">
+          <div>
+            <p class="eyebrow">Craving rescue</p>
+            <h2>3分だけ若返り側に残る</h2>
+          </div>
+          <strong id="rescueTimer">03:00</strong>
+        </div>
+        <p id="rescueText">その1本は、肌の血流をまた止める。水を飲んで、肩を回して、呼吸を戻しましょう。</p>
+        <div class="reason-row">
+          <button type="button" data-reason="疲れた">疲れた</button>
+          <button type="button" data-reason="区切り">区切り</button>
+          <button type="button" data-reason="イライラ">イライラ</button>
+          <button type="button" data-reason="帰宅後">帰宅後</button>
+        </div>
+      </section>
+
+      <section class="metrics-grid" aria-label="若返りの内訳">
+        <article>
+          <span>肌血流</span>
+          <strong id="skinMetric">--</strong>
+        </article>
+        <article>
+          <span>口元老化</span>
+          <strong id="mouthMetric">--</strong>
+        </article>
+        <article>
+          <span>声の若さ</span>
+          <strong id="voiceMetric">--</strong>
+        </article>
+        <article>
+          <span>息切れ回復</span>
+          <strong id="breathMetric">--</strong>
+        </article>
+      </section>
+
+      <section class="log-panel">
+        <div class="section-title">
+          <h2>今日の若返りログ</h2>
+          <span id="todayDate"></span>
+        </div>
+        <div class="slider-list">
+          <label>
+            <span>顔色</span>
+            <input type="range" min="0" max="5" value="3" id="complexionLog">
+          </label>
+          <label>
+            <span>声の出やすさ</span>
+            <input type="range" min="0" max="5" value="3" id="voiceLog">
+          </label>
+          <label>
+            <span>疲れ顔の少なさ</span>
+            <input type="range" min="0" max="5" value="3" id="fatigueLog">
+          </label>
+        </div>
+      </section>
+
+      <section class="summary-panel">
+        <div>
+          <span>吸わなかった本数</span>
+          <strong id="avoidedCount">--本</strong>
+        </div>
+        <div>
+          <span>節約額</span>
+          <strong id="savedMoney">--円</strong>
+        </div>
+        <div>
+          <span>今日の記録</span>
+          <strong id="todaySmoked">--本</strong>
+        </div>
+      </section>
+
+      <aside class="settings hidden" id="settingsPanel" aria-label="設定">
+        <div class="settings-card">
+          <div class="section-title">
+            <h2>初期設定</h2>
+            <button class="text-button" id="closeSettings" type="button">閉じる</button>
+          </div>
+          <label>
+            禁煙開始日時
+            <input id="quitStart" type="datetime-local">
+          </label>
+          <label>
+            1日の喫煙本数
+            <input id="dailyCigs" type="number" min="1" max="80" value="15">
+          </label>
+          <label>
+            1箱の価格
+            <input id="packPrice" type="number" min="100" max="2000" value="600">
+          </label>
+          <button class="save-button" id="saveSettings" type="button">保存</button>
+        </div>
+      </aside>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
