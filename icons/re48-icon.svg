@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Re:48">
+  <defs>
+    <linearGradient id="bg" x1="70" y1="40" x2="450" y2="480" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff7ec"/>
+      <stop offset="0.48" stop-color="#e9f8f4"/>
+      <stop offset="1" stop-color="#16745f"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="108" y1="90" x2="410" y2="424" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d49c31"/>
+      <stop offset="0.45" stop-color="#26a69a"/>
+      <stop offset="1" stop-color="#16745f"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#172126" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="164" fill="#ffffff" opacity="0.72" filter="url(#shadow)"/>
+  <path d="M256 92a164 164 0 1 1-117.7 278.2" fill="none" stroke="url(#ring)" stroke-width="34" stroke-linecap="round"/>
+  <path d="M122 282c-12-88 44-171 132-188" fill="none" stroke="#d49c31" stroke-width="34" stroke-linecap="round" opacity="0.95"/>
+  <path d="M310 109c22 11 41 27 57 46" fill="none" stroke="#16745f" stroke-width="34" stroke-linecap="round" opacity="0.88"/>
+  <text x="256" y="246" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="88" font-weight="800" fill="#172126">Re</text>
+  <text x="256" y="335" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="104" font-weight="900" fill="#16745f">48</text>
+  <circle cx="379" cy="145" r="18" fill="#d49c31"/>
+</svg>

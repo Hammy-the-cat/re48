@@ -1,0 +1,23 @@
+{
+  "name": "Re:48 - 若返り禁煙スコア",
+  "short_name": "Re:48",
+  "description": "48歳からのアンチエイジング禁煙トラッカー",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f4ef",
+  "theme_color": "#16745f",
+  "icons": [
+    {
+      "src": "icons/re48-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/re48-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
